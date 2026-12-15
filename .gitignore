@@ -1,0 +1,14 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# ROS bags and database
+*.bag
+*.db3
+
+# Environment variables
+.env
+
+# Editor configuration
+.vscode/
